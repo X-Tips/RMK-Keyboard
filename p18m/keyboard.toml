@@ -1,0 +1,114 @@
+[keyboard]
+name = "XTips_P18m"
+vendor_id = 0x4c4b
+product_id = 0x5042
+manufacturer = "X.Tips"
+product_name = "X.Tips P18m"
+chip = "nrf52840"
+usb_enable = true
+
+[matrix]
+row_pins = ["P0_10", "P0_09", "P0_17", "P0_08"]
+col_pins = ["P1_13", "P0_31", "P1_04", "P1_06", "P1_11"]
+row2col = false
+
+[layout]
+rows = 4
+cols = 5
+map = """
+(0,0) (0,1) (0,2) (0,3) (0,4)
+(1,0) (1,1) (1,2) (1,3) (1,4)
+(2,0) (2,1) (2,2) (2,3) (2,4)
+(3,0) (3,1) (3,2) (3,3) (3,4)
+"""
+
+[keymap]
+layers = 9
+
+[[keymap.layer]]
+name = "default"
+keys = """
+No No Kc7 Kc8 Kc9
+KpPlus KpAsterisk Kc4 Kc5 Kc6
+KpMinus KpSlash Kc1 Kc2 Kc3
+Escape Backspace LT(1, Enter) Kc0 KpDot
+"""
+
+[[keymap.layer]]
+name = "fn1"
+keys = """
+No No Home Up PageUp
+User5 User0 Left Equal Right
+User6 User1 End Down PageDown
+User6 No No WM(C, LCtrl) WM(V, LCtrl)
+"""
+
+[[keymap.layer]]
+name = "fn2"
+keys = """
+No No No No No
+No No No No No
+No No No No No
+No No No No No
+"""
+
+[[keymap.layer]]
+name = "fn3"
+keys = """
+No No No No No
+No No No No No
+No No No No No
+No No No No No
+"""
+
+[[keymap.layer]]
+name = "fn4"
+keys = """
+No No No No No
+No No No No No
+No No No No No
+No No No No No
+"""
+
+[[keymap.layer]]
+name = "fn5"
+keys = """
+No No No No No
+No No No No No
+No No No No No
+No No No No No
+"""
+
+[[keymap.layer]]
+name = "fn6"
+keys = """
+No No No No No
+No No No No No
+No No No No No
+No No No No No
+"""
+
+[[keymap.layer]]
+name = "fn7"
+keys = """
+No No No No No
+No No No No No
+No No No No No
+No No No No No
+"""
+
+[[keymap.layer]]
+name = "fn8"
+keys = """
+No No No No No
+No No No No No
+No No No No No
+No No No No No
+"""
+
+[ble]
+enabled = true
+
+[host]
+vial_enabled = true
+rynk_enabled = false
