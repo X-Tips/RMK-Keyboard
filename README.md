@@ -1,9 +1,9 @@
 # X.Tips
 
-> Ô¸Ð¡¼üÅÌ¸øÄã´øÀ´´ó¿ìÀÖ
+> æ„¿å°é”®ç›˜ç»™ä½ å¸¦æ¥å¤§å¿«ä¹
 
-Ô­´´Ð¡¼üÅÌ¹¤½³ÊÒ £ü ×¨×¢Ó²¼þ¼«¼ò£¬ºÃÓÃ¿É¿¿µÄÔ­´´Ð¡¼üÅÌ¡£
-Á½ÄêÏÐÓã 90+²úÆ·£¬**3000+ µ¥**£¬500+ ·ÛË¿£¬L7¶¥¼¶ÓãÐ¡ÆÌ¡£²»¿¿ÓªÏú£¬Ö»¿¿¿Ú±®¡£
+åŽŸåˆ›å°é”®ç›˜å·¥åŒ å®¤ ï½œ ä¸“æ³¨ç¡¬ä»¶æžç®€ï¼Œå¥½ç”¨å¯é çš„åŽŸåˆ›å°é”®ç›˜ã€‚
+ä¸¤å¹´é—²é±¼ 90+äº§å“ï¼Œ**3000+ å•**ï¼Œ500+ ç²‰ä¸ï¼ŒL7é¡¶çº§é±¼å°é“ºã€‚ä¸é è¥é”€ï¼Œåªé å£ç¢‘ã€‚
 https://www.goofish.com/personal?userId=137976734
 
 
@@ -16,25 +16,25 @@ URL: www.umux.com
 
 -----------------------
 
-> **ÐÞ¸Ä¼üÎ»£º**
+> **ä¿®æ”¹é”®ä½ï¼š**
 
-- Ö§³ÖµÄ¼üÅÌ£ºp18n / p31n / p48n / p61n / p76n / x35n / x36n µÈµÈ
-- Vial ¸Ä¼ü£º½«¼üÅÌÁ¬½Óµ½µçÄÔ£¬´ò¿ª±¾µØvialÈí¼þ»òÊ¹ÓÃÍøÒ³°æ https://get.vial.today/ ÊµÊ±ÐÞ¸Ä£¬²»ÓÃÖØÐÂ±àÒë
-- ¸Ä´úÂëË¢»ú£º¿É°²×°±¾µØ±àÒë»·¾³£¬»òÊ¹ÓÃÒÔÏÂµÄgithub Actions·½Ê½±àÒë¹Ì¼þ
-   1. ¸Ä¼ü - ±à¼­¶ÔÓ¦¼üÅÌµÄ keyboard.toml ÎÄ¼þ¡£
-   2. ±àÒë - Actions ¡ú Run workflow ¡ú ÏÂÀ­Ñ¡ÔñÕýÈ·µÄ¼üÅÌÐÍºÅ¡£
-   3. ÏÂÔØ - µÈ´ý±àÒëÍê³É£¬ÏÂÔØ .uf2 ÎÄ¼þ¡£
-   4. Ë¢Èë - Á¬µçÄÔºó£¬°´Ò»ÏÂ Bootloader ¼ü£¬»ò´ò¿ªºó¸Ç°´ Reset Á½´Î£¬°Ñ .uf2 ÍÏ½ø³öÏÖµÄ U ÅÌ¡£
+- æ”¯æŒçš„é”®ç›˜ï¼šp18n / p31n / p48n / p61n / p76n / x35n / x36n ç­‰ç­‰
+- Vial æ”¹é”®ï¼šå°†é”®ç›˜è¿žæŽ¥åˆ°ç”µè„‘ï¼Œæ‰“å¼€æœ¬åœ°vialè½¯ä»¶æˆ–ä½¿ç”¨ç½‘é¡µç‰ˆ https://get.vial.today/ å®žæ—¶ä¿®æ”¹ï¼Œä¸ç”¨é‡æ–°ç¼–è¯‘
+- æ”¹ä»£ç åˆ·æœºï¼šå¯å®‰è£…æœ¬åœ°ç¼–è¯‘çŽ¯å¢ƒï¼Œæˆ–ä½¿ç”¨ä»¥ä¸‹çš„github Actionsæ–¹å¼ç¼–è¯‘å›ºä»¶
+   1. æ”¹é”® - ç¼–è¾‘å¯¹åº”é”®ç›˜çš„ keyboard.toml æ–‡ä»¶ã€‚
+   2. ç¼–è¯‘ - Actions â†’ Run workflow â†’ ä¸‹æ‹‰é€‰æ‹©æ­£ç¡®çš„é”®ç›˜åž‹å·ã€‚
+   3. ä¸‹è½½ - ç­‰å¾…ç¼–è¯‘å®Œæˆï¼Œä¸‹è½½ .uf2 æ–‡ä»¶ã€‚
+   4. åˆ·å…¥ - è¿žç”µè„‘åŽï¼ŒæŒ‰ä¸€ä¸‹ Bootloader é”®ï¼Œæˆ–æ‰“å¼€åŽç›–æŒ‰ Reset ä¸¤æ¬¡ï¼ŒæŠŠ .uf2 æ‹–è¿›å‡ºçŽ°çš„ U ç›˜ã€‚
 
 > **Edit Keymap**
 
-- Supported Keyboards: p20n / p31n / p48n / p61n / p76n / x35n / x36n ...
+- Supported Keyboards: p18n / p31n / p48n / p61n / p76n / x35n / x36n ...
 
 - Remapping keys with Vial: Connect the keyboard to your computer, then open the local Vial app or the web version at https://get.vial.today/ to remap keys in real time without recompiling.
 
 - Modifying code and flashing firmware: You can set up a local build environment, or use the GitHub Actions workflow below:
 
-   1. Edit ¨C Edit the keyboard.toml file for your keyboard model.
-   2. Build ¨C Go to Actions ¡ú Run workflow ¡ú select the correct keyboard model from the dropdown.
-   3. Download ¨C Wait for the build to finish, then download the .uf2 file.
-   4. Flash ¨C Connect the keyboard to your computer, press the Bootloader key, or open the back cover and press Reset twice, then drag the .uf2 file into the USB drive that appears.
+   1. Edit â€“ Edit the keyboard.toml file for your keyboard model.
+   2. Build â€“ Go to Actions â†’ Run workflow â†’ select the correct keyboard model from the dropdown.
+   3. Download â€“ Wait for the build to finish, then download the .uf2 file.
+   4. Flash â€“ Connect the keyboard to your computer, press the Bootloader key, or open the back cover and press Reset twice, then drag the .uf2 file into the USB drive that appears.
