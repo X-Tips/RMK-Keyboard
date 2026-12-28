@@ -1,0 +1,41 @@
+name: Build RMK firmware
+
+on:
+  workflow_dispatch:
+    inputs:
+      keyboard:
+        description: "要编译的键盘目录"
+        required: true
+        type: choice
+        options:
+          - p18m
+          - p21m
+          - p31m
+          - p48m
+          - p61m
+          - p76m
+          - x35m
+          - x36m
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 检查键盘目录和配置文件
+        run: |
+          KB="${{ inputs.keyboard }}"
+          DIR="$KB"
+          echo "检查目录: $DIR"
+          test -d "$DIR" || { echo "❌ 缺少目录 $DIR"; exit 1; }
+          test -f "$DIR/keyboard.toml" || { echo "❌ 缺少 $DIR/keyboard.toml"; exit 1; }
+          test -f "$DIR/vial.json" || { echo "❌ 缺少 $DIR/vial.json"; exit 1; }
+          echo "✅ $DIR 配置存在"
+
+  build:
+    needs: validate
+    uses: rmk-rs/rmk/.github/workflows/user_build.yml@main
+    with:
+      keyboard_toml_path: "${{ inputs.keyboard }}/keyboard.toml"
+      vial_json_path: "${{ inputs.keyboard }}/vial.json"
