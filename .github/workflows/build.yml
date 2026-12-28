@@ -9,7 +9,6 @@ on:
         type: choice
         options:
           - p18m
-          - p21m
           - p31m
           - p48m
           - p61m

@@ -1,0 +1,118 @@
+[keyboard]
+name = "XTips_X36m"
+vendor_id = 0x4c4b
+product_id = 0x5048
+manufacturer = "X.Tips"
+product_name = "X.Tips X36m"
+chip = "nrf52840"
+usb_enable = true
+
+[matrix]
+row_pins = ["P0_06", "P0_20", "P0_17", "P0_08"]
+col_pins = ["P0_22", "P0_24", "P1_00", "P0_11", "P1_04", "P1_06", "P0_09", "P0_10", "P1_11", "P1_13", "P1_15", "P0_02"]
+row2col = false
+
+[layout]
+rows = 4
+cols = 12
+map = """
+(0,0) (0,1) (0,2) (0,3) (0,4) (0,5) (0,6) (0,7) (0,8) (0,9) (0,10) (0,11)
+(1,0) (1,1) (1,2) (1,3) (1,4) (1,5) (1,6) (1,7) (1,8) (1,9) (1,10) (1,11)
+(2,0) (2,1) (2,2) (2,3) (2,4) (2,5) (2,6) (2,7) (2,8) (2,9) (2,10) (2,11)
+(3,3) (3,4) (3,5) (3,6) (3,7) (3,8)
+"""
+
+[keymap]
+layers = 9
+
+[[keymap.layer]]
+name = "default"
+keys = """
+Escape Q W E R T Y U I O P Backspace
+Tab A S D F G H J K L Semicolon Enter
+Delete Z X C V B N M LT(3, Comma) Dot Slash Delete
+LCtrl LT(1, Space) LShift LAlt LT(2, Space) LGui
+"""
+
+[[keymap.layer]]
+name = "fn1"
+keys = """
+WM(Grave, LShift) Kc7 Kc8 Kc9 KpDot KpPlus WM(Kc5, LShift) WM(Kc4, LShift) WM(Kc1, LShift) LeftBracket RightBracket WM(Quote, LShift)
+Grave Kc4 Kc5 Kc6 Kc0 KpMinus WM(Kc7, LShift) WM(Kc3, LShift) WM(Backslash, LShift) WM(LeftBracket, LShift) WM(RightBracket, LShift) Quote
+Equal Kc1 Kc2 Kc3 Backspace KpAsterisk Backslash WM(Kc2, LShift) WM(Kc6, LShift) WM(Kc9, LShift) WM(Kc0, LShift) WM(Minus, LShift)
+LCtrl TO(0) LShift LAlt WM(Space, LGui) LGui
+"""
+
+[[keymap.layer]]
+name = "fn2"
+keys = """
+User5 User0 F1 F2 F3 F4 PageUp Home Up End WM(Up, LShift) WM(Down, LShift)
+User6 User1 F5 F6 F7 F8 PageDown Left Down Right WM(Left, LShift) WM(Right, LShift)
+No User2 F9 F10 F11 F12 MediaPlayPause AudioMute AudioVolDown AudioVolUp MediaPrevTrack MediaNextTrack
+LCtrl WM(Space, LGui) LShift LAlt TO(0) LGui
+"""
+
+[[keymap.layer]]
+name = "fn3"
+keys = """
+No No No No No No No No No No No No
+No No No No No No No No No No No No
+No No No No No No No No No No No No
+No No No No MO(4) No
+"""
+
+[[keymap.layer]]
+name = "fn4"
+keys = """
+No No No No No No No No No No No No
+No No No No No No No No No No No No
+No No No No No No No No No No No No
+No No No Bootloader No No
+"""
+
+[[keymap.layer]]
+name = "fn5"
+keys = """
+No No No No No No No No No No No No
+No No No No No No No No No No No No
+No No No No No No No No No No No No
+No No No No No No
+"""
+
+[[keymap.layer]]
+name = "fn6"
+keys = """
+No No No No No No No No No No No No
+No No No No No No No No No No No No
+No No No No No No No No No No No No
+No No No No No No
+"""
+
+[[keymap.layer]]
+name = "fn7"
+keys = """
+No No No No No No No No No No No No
+No No No No No No No No No No No No
+No No No No No No No No No No No No
+No No No No No No
+"""
+
+[[keymap.layer]]
+name = "fn8"
+keys = """
+No No No No No No No No No No No No
+No No No No No No No No No No No No
+No No No No No No No No No No No No
+No No No No No No
+"""
+
+[ble]
+enabled = true
+
+[host]
+vial_enabled = true
+rynk_enabled = false
+insecure = true
+
+[storage]
+clear_layout = false

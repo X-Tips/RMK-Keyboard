@@ -40,7 +40,7 @@ keys = """
 No No Home Up PageUp
 User5 User0 Left Equal Right
 User6 User1 End Down PageDown
-User6 No No WM(C, LCtrl) WM(V, LCtrl)
+No User2 No WM(C, LCtrl) WM(V, LCtrl)
 """
 
 [[keymap.layer]]
@@ -112,3 +112,7 @@ enabled = true
 [host]
 vial_enabled = true
 rynk_enabled = false
+insecure = true
+
+[storage]
+clear_layout = false

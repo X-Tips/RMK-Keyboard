@@ -1,0 +1,108 @@
+[keyboard]
+name = "XTips_P31m"
+vendor_id = 0x4c4b
+product_id = 0x5045
+manufacturer = "X.Tips"
+product_name = "X.Tips P31m"
+chip = "nrf52840"
+usb_enable = true
+
+[matrix]
+row_pins = ["P0_17", "P0_22", "P0_20"]
+col_pins = ["P0_24", "P1_00", "P0_11", "P1_04", "P1_06", "P0_09", "P0_10", "P1_11", "P1_13", "P1_15", "P0_02"]
+row2col = false
+
+[layout]
+rows = 3
+cols = 11
+map = """
+(0,0) (0,1) (0,2) (0,3) (0,4) (0,6) (0,7) (0,8) (0,9) (0,10)
+(1,0) (1,1) (1,2) (1,3) (1,4) (1,6) (1,7) (1,8) (1,9) (1,10)
+(2,0) (2,1) (2,2) (2,3) (2,4) (2,5) (2,6) (2,7) (2,8) (2,9) (2,10)
+"""
+
+[keymap]
+layers = 9
+
+[[keymap.layer]]
+name = "default"
+keys = """
+LT(4, Q) W E R T Y U I O LT(6, P)
+A S D F G H J K L Enter
+MT(Z, LGui) MT(X, LAlt) MT(C, LCtrl) MT(V, LShift) LT(1, B) LT(3, Space) LT(2, N) MT(M, RShift) MT(Comma, RCtrl) MT(Dot, RAlt) MT(Backspace, RGui)
+"""
+
+[[keymap.layer]]
+name = "fn1"
+keys = """
+Kc7 Kc8 Kc9 KpDot KpPlus KpAsterisk WM(Kc4, LShift) WM(Semicolon, LShift) WM(Backslash, LShift) Grave
+Kc4 Kc5 Kc6 Kc0 KpMinus KpSlash WM(Kc3, LShift) WM(LeftBracket, LShift) WM(RightBracket, LShift) Semicolon
+Kc1 Kc2 Kc3 Backspace TO(0) KpEnter Backslash WM(Kc7, LShift) WM(Comma, LShift) WM(Dot, LShift) Quote
+"""
+
+[[keymap.layer]]
+name = "fn2"
+keys = """
+WM(Grave, LShift) WM(Kc5, LShift) WM(Minus, LShift) WM(Kc6, LShift) WM(LeftBracket, LShift) WM(RightBracket, LShift) Home Up End PageUp
+WM(Kc2, LShift) WM(Quote, LShift) WM(Kc1, LShift) WM(Slash, LShift) WM(Kc9, LShift) WM(Kc0, LShift) Left Down Right PageDown
+LGui LAlt LCtrl LShift Equal WM(Space, LGui) TO(0) CapsLock Tab Escape Delete
+"""
+
+[[keymap.layer]]
+name = "fn3"
+keys = """
+User5 User0 User1 User2 AudioVolDown AudioVolUp F9 F10 F11 F12
+User6 No No No MediaPrevTrack MediaNextTrack F5 F6 F7 F8
+LGui LAlt LCtrl LShift MediaPlayPause TO(0) AudioMute F1 F2 F3 F4
+"""
+
+[[keymap.layer]]
+name = "fn4"
+keys = """
+TO(0) WM(W, LShift | LCtrl | LAlt) WM(E, LShift | LCtrl | LAlt) WM(R, LShift | LCtrl | LAlt) WM(T, LShift | LCtrl | LAlt) WM(Y, LShift | LCtrl | LAlt) WM(U, LShift | LCtrl | LAlt) WM(I, LShift | LCtrl | LAlt) WM(O, LShift | LCtrl | LAlt) WM(P, LShift | LCtrl | LAlt)
+WM(A, LShift | LCtrl | LAlt) WM(S, LShift | LCtrl | LAlt) WM(D, LShift | LCtrl | LAlt) WM(F, LShift | LCtrl | LAlt) WM(G, LShift | LCtrl | LAlt) WM(H, LShift | LCtrl | LAlt) WM(J, LShift | LCtrl | LAlt) WM(K, LShift | LCtrl | LAlt) WM(L, LShift | LCtrl | LAlt) WM(Enter, LShift | LCtrl | LAlt)
+WM(Z, LShift | LCtrl | LAlt) WM(X, LShift | LCtrl | LAlt) WM(C, LShift | LCtrl | LAlt) WM(V, LShift | LCtrl | LAlt) WM(B, LShift | LCtrl | LAlt) MO(5) WM(N, LShift | LCtrl | LAlt) WM(M, LShift | LCtrl | LAlt) WM(Comma, LShift | LCtrl | LAlt) WM(Dot, LShift | LCtrl | LAlt) WM(Backspace, LShift | LCtrl | LAlt)
+"""
+
+[[keymap.layer]]
+name = "fn5"
+keys = """
+WM(Q, LAlt | LGui) WM(W, LAlt | LGui) WM(E, LAlt | LGui) WM(R, LAlt | LGui) WM(T, LAlt | LGui) WM(Y, LAlt | LGui) WM(U, LAlt | LGui) WM(I, LAlt | LGui) WM(O, LAlt | LGui) WM(P, LAlt | LGui)
+WM(A, LAlt | LGui) WM(S, LAlt | LGui) WM(D, LAlt | LGui) WM(F, LAlt | LGui) WM(G, LAlt | LGui) WM(H, LAlt | LGui) WM(J, LAlt | LGui) WM(K, LAlt | LGui) WM(L, LAlt | LGui) WM(Enter, LAlt | LGui)
+Menu Insert ScrollLock NumLock Pause TO(0) PrintScreen No Bootloader WM(LeftBracket, LShift | LCtrl | LAlt) WM(RightBracket, LShift | LCtrl | LAlt)
+"""
+
+[[keymap.layer]]
+name = "fn6"
+keys = """
+No No No No No No No No No No
+No No No No No No No No No No
+No No No No No No No No No No No
+"""
+
+[[keymap.layer]]
+name = "fn7"
+keys = """
+No No No No No No No No No No
+No No No No No No No No No No
+No No No No No No No No No No No
+"""
+
+[[keymap.layer]]
+name = "fn8"
+keys = """
+No No No No No No No No No No
+No No No No No No No No No No
+No No No No No No No No No No No
+"""
+
+[ble]
+enabled = true
+
+[host]
+vial_enabled = true
+rynk_enabled = false
+insecure = true
+
+[storage]
+clear_layout = false
