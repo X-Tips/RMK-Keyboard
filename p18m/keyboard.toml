@@ -7,6 +7,12 @@ product_name = "X.Tips P18m"
 chip = "nrf52840"
 usb_enable = true
 
+[rmk]
+combo_max_num = 64
+morse_max_num = 64
+morse_profile_max_num = 64
+macro_space_size = 2048
+
 [matrix]
 row_pins = ["P0_10", "P0_09", "P0_17", "P0_08"]
 col_pins = ["P1_13", "P0_31", "P1_04", "P1_06", "P1_11"]
