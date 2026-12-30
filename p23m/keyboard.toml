@@ -1,0 +1,134 @@
+[keyboard]
+name = "XTips_P23m"
+vendor_id = 0x4c4b
+product_id = 0x5049
+manufacturer = "X.Tips"
+product_name = "X.Tips P23m"
+chip = "nrf52840"
+usb_enable = true
+
+[matrix]
+row_pins = ["P1_00", "P0_11", "P0_17", "P0_08", "P0_06"]
+col_pins = ["P0_10", "P0_31", "P1_04", "P1_06", "P0_09"]
+row2col = false
+
+[layout]
+rows = 5
+cols = 5
+map = """
+(0,2) (0,3) (0,4)
+(1,0) (1,1) (1,2) (1,3) (1,4)
+(2,0) (2,1) (2,2) (2,3) (2,4)
+(3,0) (3,1) (3,2) (3,3) (3,4)
+(4,0) (4,1) (4,2) (4,3) (4,4)
+"""
+
+[keymap]
+layers = 9
+
+[[keymap.layer]]
+name = "default"
+keys = """
+LT(1, Escape) Kc5 Kc0
+F4 F8 F12 Kc4 Kc9
+F3 F7 F11 Kc3 Kc8
+F2 F6 F10 Kc2 Kc7
+F1 F5 F9 Kc1 Kc6
+"""
+
+[[keymap.layer]]
+name = "fn1"
+keys = """
+TO(0) No No
+User5 User0 No No No
+User6 User1 No No No
+User6 User2 No No No
+No User3 No No No
+"""
+
+[[keymap.layer]]
+name = "fn2"
+keys = """
+No No No
+No No No No No
+No No No No No
+No No No No No
+No No No No No
+"""
+
+[[keymap.layer]]
+name = "fn3"
+keys = """
+No No No
+No No No No No
+No No No No No
+No No No No No
+No No No No No
+"""
+
+[[keymap.layer]]
+name = "fn4"
+keys = """
+No No No
+No No No No No
+No No No No No
+No No No No No
+No No No No No
+"""
+
+[[keymap.layer]]
+name = "fn5"
+keys = """
+No No No
+No No No No No
+No No No No No
+No No No No No
+No No No No No
+"""
+
+[[keymap.layer]]
+name = "fn6"
+keys = """
+No No No
+No No No No No
+No No No No No
+No No No No No
+No No No No No
+"""
+
+[[keymap.layer]]
+name = "fn7"
+keys = """
+No No No
+No No No No No
+No No No No No
+No No No No No
+No No No No No
+"""
+
+[[keymap.layer]]
+name = "fn8"
+keys = """
+No No No
+No No No No No
+No No No No No
+No No No No No
+No No No No No
+"""
+
+[ble]
+enabled = true
+
+[host]
+vial_enabled = true
+rynk_enabled = false
+insecure = true
+
+[rmk]
+combo_max_num = 64
+morse_max_num = 64
+morse_profile_max_num = 64
+macro_space_size = 2048
+
+[storage]
+clear_layout = false
