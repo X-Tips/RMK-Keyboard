@@ -8,6 +8,7 @@ on:
         required: true
         type: choice
         options:
+          # === RMK_MODELS_START ===
           - p18m
           - p23m
           - p31m
@@ -16,7 +17,7 @@ on:
           - p76m
           - x35m
           - x36m
-
+          # === RMK_MODELS_END ===
 jobs:
   validate:
     runs-on: ubuntu-latest
